@@ -1,3 +1,3 @@
-# Catalyst Eastern Townhall Translation Compensation structure
+# C3ETH: Translation Compensation structure
 
 _start here_
