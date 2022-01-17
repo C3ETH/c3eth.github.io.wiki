@@ -1,0 +1,1 @@
+Welcome to our dictionary. Cardano, as a blockchain, is a new technology that draws upon a large pool of knowledge. As such it contains many new terms. This dictionary is our attempt at describing all these new terms.
