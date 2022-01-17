@@ -1,0 +1,9 @@
+### Please tell us about your success?
+
+We've only recently started and have been sorting operational aspects of the project and getting a Nix-based infrastructure sorted out (Learning Nix and getting OCaml and Python config working). We've been doing significant engagement with people in and outside the Cardano ecosystem the past few weeks. We've submitted three related proposals into fund7 that build upon our work in this proposal and that has resulted in the (part-time) team expanding to include an impact investment fund manager, a commercial person, and product designer.
+
+### What is your next milestone? 
+
+Operational aspects setup, project planning and team working organised. Working on the initial specification. Nix infrastructure established and continued engagement.
+
+Eastern Townhall (Co-Organiser), and worked on/reviewed several fund7 proposals.
