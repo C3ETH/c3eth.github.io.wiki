@@ -1,5 +1,3 @@
-# Catalyst TV Episode Documentation
-
 Welcome to the catalyst TV template documentation page!
 
 [Catalyst TV](https://www.youtube.com/channel/UC1O886HERDjIZ-kZ-WVuYAg) is a 3-5 minute conversation with Cardano Catalyst TV is the fastest means to approach viewers to give general insights and increase reputation.
