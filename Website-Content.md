@@ -4,6 +4,14 @@ Here you will find all the relevant information on adding content to the eastern
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/xbxhZnRmbVg/0.jpg)](https://www.youtube.com/watch?v=xbxhZnRmbVg&t=1s)
 
+Please read [CONTRIBUTING.md](https://github.com/C3ETH/c3eth.github.io/blob/main/README/id/CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
+
+See also the list of [contributors](https://github.com/c3eth/c3eth.github.io/graphs/contributors) who participated in this project.
+
+Thanks goes to these wonderful contributors (see [emoji key](https://allcontributors.org/docs/en/emoji-key)):
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
+
 ## Content Frontmatter Templates
 Below are basic templates with some [YAML](https://yaml.org/) front matter to get you started on your content journey. Make sure your file extensions are `.md` and placed in the appropriate folder location. If you are unsure, watch the video above to get familiar with the process. 
 
