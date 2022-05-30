@@ -1,4 +1,4 @@
-## Hello Contributor!
+## Introduction
 
 Please read [CONTRIBUTING.md](https://github.com/C3ETH/c3eth.github.io/blob/main/README/id/CONTRIBUTING.md) for details on our code of conduct, and the process for submitting pull requests to us.
 
