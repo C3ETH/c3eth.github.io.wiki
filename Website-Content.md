@@ -1,5 +1,46 @@
-## Hello Contributor! 
+## Hello Contributor!
 
-Here you will find all the relevant information on adding content to the eastern towhall website. To get started you can start by watching the video below, information on templates are nested accordingly in the side-bar heirachy.
+Here you will find all the relevant information on adding content to the eastern townhall website. You can start by watching the video below; information on templates is nested accordingly in the side-bar hierarchy.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/xbxhZnRmbVg/0.jpg)](https://www.youtube.com/watch?v=xbxhZnRmbVg&t=1s)
+
+## Content Frontmatter Templates
+Below are basic templates with some [YAML](https://yaml.org/) front matter to get you started on your content journey. Make sure your file extensions are `.md` and placed in the appropriate folder location. If you are unsure, watch the video above to get familiar with the process. 
+
+Some valuable resources on [Markdown](https://www.markdownguide.org/getting-started/) for those unfamiliar with the syntax and who need a refresher.
+
+_Reminder:_ The front matter is important and must be inside every markdown file for content. If there is no YAML present then the side build will fail.
+
+### Front Matter with all attributes
+```yaml=
+---
+title: "< name of the post, should be named the same as the link title to avoide confusion >"
+linkTitle: "< name of the link to the title >"
+description: "<a small description of the post, this must be enclosed by double quotes "">"
+author: <name of the person who authored this post>
+date: yyyy-mm-dd
+resources:
+- src: "**.{png,jpg} <extension of the image in scope of the directory>"
+  title: "Image #:counter" "<Title of the image>"
+  params:
+    byline: "<small description of the photo or liscenses and authors to the artifact>"
+---
+```
+### Font Matter with Basic Attributes
+```yaml=
+---
+title: ""
+linkTitle: ""
+author: Test-Author
+date: yyyy-mm-dd
+description: ""
+---
+```
+### Front Matter for `_Index.md`
+```yaml=
+---
+title: ""
+linkTitle: ""
+weight: 20
+---
+```
