@@ -12,7 +12,7 @@ Some valuable resources on [Markdown](https://www.markdownguide.org/getting-star
 _Reminder:_ The front matter is important and must be inside every markdown file for content. If there is no YAML present then the side build will fail.
 
 ### Front Matter with all attributes
-```yaml=
+```yaml
 ---
 title: "< name of the post, should be named the same as the link title to avoide confusion >"
 linkTitle: "< name of the link to the title >"
@@ -26,8 +26,9 @@ resources:
     byline: "<small description of the photo or liscenses and authors to the artifact>"
 ---
 ```
+
 ### Font Matter with Basic Attributes
-```yaml=
+```yaml
 ---
 title: ""
 linkTitle: ""
@@ -36,8 +37,9 @@ date: yyyy-mm-dd
 description: ""
 ---
 ```
+
 ### Front Matter for `_Index.md`
-```yaml=
+```yaml
 ---
 title: ""
 linkTitle: ""
