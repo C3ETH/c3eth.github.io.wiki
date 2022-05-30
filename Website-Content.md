@@ -6,7 +6,7 @@ See also the list of [contributors](https://github.com/c3eth/c3eth.github.io/gra
 
 Here you will find all the relevant information on adding content to the eastern townhall website. You can start by watching the video below; information on templates is nested accordingly in the side-bar hierarchy.
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/xbxhZnRmbVg/0.jpg)](https://www.youtube.com/watch?v=xbxhZnRmbVg&t=1s)
+[![ceth web workshop](https://img.youtube.com/vi/nIEBMESoSRk/0.jpg)](https://www.youtube.com/watch?v=nIEBMESoSRk)
 
 ## Content Frontmatter Templates
 Below are basic templates with some [YAML](https://yaml.org/) front matter to get you started on your content journey. Make sure your file extensions are `.md` and placed in the appropriate folder location. If you are unsure, watch the video above to get familiar with the process. 
